@@ -1,0 +1,143 @@
+import { SubjectInfo } from '../types/exam';
+
+export const SUBJECTS: SubjectInfo[] = [
+  {
+    id: 'ipas',
+    name: 'IPAS (Bunyi dan Pendengaran)',
+    shortName: 'IPAS',
+    babLabel: 'ASAS Ganjil · Bunyi dan Pendengaran',
+    description:
+      'Sumber & perambatan bunyi (padat, cair, gas, ruang hampa), sifat gelombang bunyi, pemantulan/gema, audiosonik–infrasonik–ultrasonik, bagian telinga, dan kesehatan telinga.',
+    topics: [
+      'Sumber & Perambatan Bunyi',
+      'Sifat Gelombang Bunyi',
+      'Pemantulan Bunyi',
+      'Audiosonik, Infrasonik & Ultrasonik',
+      'Bagian & Fungsi Telinga',
+      'Kesehatan Telinga & Percobaan',
+    ],
+    questionCount: 10,
+    durationMinutes: 20,
+    accentColor: '#059669',
+  },
+  {
+    id: 'matematika',
+    name: 'Matematika (KPK, FPB & Pecahan)',
+    shortName: 'Matematika',
+    babLabel: 'ASAS Ganjil · KPK, FPB, dan Pecahan',
+    description:
+      'Bilangan prima & pohon faktor, FPB dua bilangan, KPK & soal cerita kejadian berulang, perbedaan FPB dan KPK, mengubah bentuk pecahan, serta membandingkan pecahan.',
+    topics: [
+      'Bilangan Prima & Faktorisasi Prima',
+      'FPB (Faktor Persekutuan Terbesar)',
+      'KPK (Kelipatan Persekutuan Terkecil)',
+      'Perbedaan FPB dan KPK',
+      'Mengubah Bentuk Pecahan',
+      'Membandingkan Pecahan',
+    ],
+    questionCount: 10,
+    durationMinutes: 20,
+    accentColor: '#0284C7',
+  },
+  {
+    id: 'bahasa_indonesia',
+    name: 'Bahasa Indonesia',
+    shortName: 'B. Indonesia',
+    babLabel: 'ASAS Ganjil · Ide Pokok, Wawancara & Idiom',
+    description:
+      'Ide pokok & kalimat utama paragraf, isi dan pesan teks wawancara, makna & penggunaan idiom, sikap santun pewawancara, serta kata tanya 5W+1H.',
+    topics: [
+      'Ide Pokok Paragraf',
+      'Teks Wawancara',
+      'Idiom',
+      'Sikap & Persiapan Wawancara',
+      'Kata Tanya (5W+1H)',
+    ],
+    questionCount: 10,
+    durationMinutes: 20,
+    accentColor: '#D97706',
+  },
+  {
+    id: 'pancasila',
+    name: 'Pendidikan Pancasila',
+    shortName: 'Pancasila',
+    babLabel: 'ASAS Ganjil · Keragaman Budaya & Pancasila',
+    description:
+      'Keragaman budaya & Bhinneka Tunggal Ika, ragam tarian/rumah adat/alat musik/makanan, sikap menghargai perbedaan, provinsi & ibu kota, pelestarian budaya, serta sila-sila Pancasila.',
+    topics: [
+      'Keragaman Budaya & Bhinneka Tunggal Ika',
+      'Ragam Budaya Daerah',
+      'Sikap terhadap Perbedaan',
+      'Provinsi & Ibu Kota',
+      'Pelestarian Budaya Daerah',
+      'Pancasila sebagai Dasar Negara',
+    ],
+    questionCount: 10,
+    durationMinutes: 20,
+    accentColor: '#DC2626',
+  },
+  {
+    id: 'bahasa_inggris',
+    name: 'Bahasa Inggris',
+    shortName: 'B. Inggris',
+    babLabel: 'ASAS Ganjil · Describing People',
+    description:
+      'Body shape (tall, short, fat, thin), hair (long, short, straight, curly, blonde, brunette, bald), face/eyes/skin/facial hair, reading descriptive text, dan writing/speaking.',
+    topics: [
+      'Body Shape',
+      'Hair',
+      'Face, Eyes, Skin & Facial Hair',
+      'Reading: Descriptive Text',
+      'Writing & Speaking',
+    ],
+    questionCount: 10,
+    durationMinutes: 20,
+    accentColor: '#4F46E5',
+  },
+  {
+    id: 'pai',
+    name: 'Pendidikan Agama Islam (PAI)',
+    shortName: 'PAI',
+    babLabel: 'ASAS Ganjil · Anak Yatim, Asmaulhusna & Berbagi',
+    description:
+      'Menyayangi anak yatim (Surah Al-Ma\'un), Asmaulhusna (Al-Qawiyyu, Al-Qayyum, Al-Muhyi, Al-Mumit, Al-Ba\'its), Aku Anak Saleh (berbakti, adab guru, jujur, khalifah), dan zakat/infak/sedekah.',
+    topics: [
+      'Menyayangi Anak Yatim',
+      'Lebih Dekat dengan Nama-Nama Allah',
+      'Aku Anak Saleh',
+      'Hidup Lapang dengan Berbagi',
+    ],
+    questionCount: 10,
+    durationMinutes: 20,
+    accentColor: '#0D9488',
+  },
+  {
+    id: 'bahasa_arab',
+    name: 'Bahasa Arab',
+    shortName: 'B. Arab',
+    babLabel: 'ASAS Ganjil · Anggota Tubuh & Kebun Binatang',
+    description:
+      'Kosakata أَعْضَاءُ الْجِسْمِ (anggota tubuh), kata tunjuk berpasangan vs tunggal, kosakata حَدِيقَةُ الْحَيَوَانَاتِ (kebun binatang), transliterasi berharakat, dan kalimat sederhana.',
+    topics: [
+      'Anggota Tubuh (أَعْضَاءُ الْجِسْمِ)',
+      'Kata Tunjuk Anggota Tubuh',
+      'Kebun Binatang (حَدِيقَةُ الْحَيَوَانَاتِ)',
+      'Kalimat Sederhana',
+    ],
+    questionCount: 10,
+    durationMinutes: 20,
+    accentColor: '#7C3AED',
+  },
+  {
+    id: 'tryout',
+    name: 'Tryout Campuran (ASAS Ganjil Kelas 5)',
+    shortName: 'Tryout Campuran',
+    babLabel: 'Gabungan 7 Mata Pelajaran ASAS Kelas 5',
+    description:
+      'Simulasi gabungan 14 soal acak dari seluruh 7 mata pelajaran sesuai Kisi-Kisi ASAS Ganjil Kelas V (IPAS, Matematika, B. Indonesia, Pancasila, B. Inggris, PAI, dan B. Arab).',
+    topics: ['IPAS', 'Matematika', 'B. Indonesia', 'Pancasila', 'B. Inggris', 'PAI', 'B. Arab'],
+    questionCount: 14,
+    durationMinutes: 25,
+    accentColor: '#0F172A',
+  },
+];

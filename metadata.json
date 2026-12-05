@@ -1,0 +1,6 @@
+{
+  "name": "Cerdas 5 — Ujian Kelas 5 SD",
+  "description": "Aplikasi ujian dan latihan soal interaktif Kurikulum Merdeka untuk siswa kelas 5 SD mencakup Matematika, IPAS, Bahasa Indonesia, Pendidikan Pancasila, dan Bahasa Inggris.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
